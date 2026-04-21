@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIPHER</title>
+  <meta name="description"
+    content="Chromecore-inspired creative portfolio of Cipher Trovela — designer, developer, digital architect." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Cursor chrome blob -->
+  <div id="cursor-blob" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Reflective grid overlay -->
+  <div class="chrome-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">[</span>CIPHER<span class="logo-bracket">]</span>
+    </a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link" data-index="01">About</a>
+      <a href="#work" class="nav-link" data-index="02">Work</a>
+      <a href="#skills" class="nav-link" data-index="03">Skills</a>
+      <a href="#contact" class="nav-link" data-index="04">Contact</a>
+    </div>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">ONLINE</span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-line"></span>
+        <span class="tag-text">DIGITAL ARCHITECT</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line" data-delay="0">
+          <span class="title-word chrome-text">CIPHER</span>
+        </span>
+        <span class="title-line" data-delay="1">
+          <span class="title-word outline-text">TROVELA</span>
+        </span>
+      </h1>
+      <p class="hero-subtitle">Crafting digital experiences at the intersection of <span class="highlight">design</span>
+        and <span class="highlight">technology</span></p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-chrome" id="view-work-btn">
+          <span class="btn-text">VIEW WORK</span>
+          <span class="btn-shine"></span>
+        </a>
+        <a href="#contact" class="btn-outline" id="contact-btn">
+          <span class="btn-text">GET IN TOUCH</span>
+        </a>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">SCROLL</span>
+      </div>
+    </div>
+    <!-- Floating chrome spheres -->
+    <div class="chrome-sphere sphere-1" aria-hidden="true"></div>
+    <div class="chrome-sphere sphere-2" aria-hidden="true"></div>
+    <div class="chrome-sphere sphere-3" aria-hidden="true"></div>
+    <div class="chrome-torus" aria-hidden="true"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-index">01</span>
+        <h2 class="section-title chrome-text">ABOUT</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-image-frame">
+            <div class="about-image" id="about-portrait"></div>
+            <div class="image-glare"></div>
+          </div>
+          <div class="about-image-label">
+            <span class="label-dot"></span>
+            <span>PROFILE_IMG.EXE</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-intro">
+            I'm a <span class="highlight">creative developer</span> and <span class="highlight">digital designer</span>
+            pushing the boundaries of what's possible on the web.
+          </p>
+          <p class="about-body">
+            With a passion for futuristic aesthetics and cutting-edge technology, I build immersive digital experiences
+            that blur the line between art and engineering. Every pixel is intentional. Every interaction is crafted.
+          </p>
+          <p class="about-body">
+            My work lives at the intersection of bold visual design and clean, performant code — creating experiences
+            that don't just look stunning but feel alive.
+          </p>
+          <!-- <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number chrome-text">5+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number chrome-text">40+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number chrome-text">15+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-index">02</span>
+        <h2 class="section-title chrome-text">SELECTED WORK</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="work-grid">
+        <!-- Project 1 -->
+        <article class="project-card" id="project-1">
+          <div class="project-image-wrapper">
+            <div class="project-image" data-project="nebula"></div>
+            <div class="project-overlay">
+              <span class="project-view">VIEW PROJECT →</span>
+            </div>
+            <div class="project-glare"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">UI/UX</span>
+              <span class="project-tag">WEB DEV</span>
+            </div>
+            <h3 class="project-title">NEBULA DASHBOARD</h3>
+            <p class="project-desc">A real-time analytics dashboard with immersive 3D data visualization and fluid
+              interactions.</p>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="project-card" id="project-2">
+          <div class="project-image-wrapper">
+            <div class="project-image" data-project="synth"></div>
+            <div class="project-overlay">
+              <span class="project-view">VIEW PROJECT →</span>
+            </div>
+            <div class="project-glare"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">BRANDING</span>
+              <span class="project-tag">MOTION</span>
+            </div>
+            <h3 class="project-title">SYNTHWAVE RECORDS</h3>
+            <p class="project-desc">Brand identity and web presence for an electronic music label pushing sonic
+              boundaries.</p>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="project-card" id="project-3">
+          <div class="project-image-wrapper">
+            <div class="project-image" data-project="quantum"></div>
+            <div class="project-overlay">
+              <span class="project-view">VIEW PROJECT →</span>
+            </div>
+            <div class="project-glare"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">APP DEV</span>
+              <span class="project-tag">AI</span>
+            </div>
+            <h3 class="project-title">QUANTUM INTERFACE</h3>
+            <p class="project-desc">An AI-powered creative tool that generates design assets from natural language
+              prompts.</p>
+          </div>
+        </article>
+        <!-- Project 4 -->
+        <article class="project-card" id="project-4">
+          <div class="project-image-wrapper">
+            <div class="project-image" data-project="void"></div>
+            <div class="project-overlay">
+              <span class="project-view">VIEW PROJECT →</span>
+            </div>
+            <div class="project-glare"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">3D</span>
+              <span class="project-tag">WEBGL</span>
+            </div>
+            <h3 class="project-title">VOID EXPERIENCE</h3>
+            <p class="project-desc">An interactive WebGL experience exploring the beauty of procedural generation and
+              particle systems.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-index">03</span>
+        <h2 class="section-title chrome-text">CAPABILITIES</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" id="skill-design">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 4L4 14V34L24 44L44 34V14L24 4Z" stroke="url(#chrome-grad-1)" stroke-width="2" />
+              <path d="M24 4V44" stroke="url(#chrome-grad-1)" stroke-width="1" opacity="0.5" />
+              <path d="M4 14L44 34" stroke="url(#chrome-grad-1)" stroke-width="1" opacity="0.5" />
+              <path d="M44 14L4 34" stroke="url(#chrome-grad-1)" stroke-width="1" opacity="0.5" />
+              <defs>
+                <linearGradient id="chrome-grad-1" x1="0" y1="0" x2="48" y2="48">
+                  <stop offset="0%" stop-color="#c0c0c0" />
+                  <stop offset="50%" stop-color="#ffffff" />
+                  <stop offset="100%" stop-color="#808080" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3 class="skill-title">DESIGN</h3>
+          <p class="skill-desc">UI/UX design, brand identity, motion graphics, and visual systems that push creative
+            boundaries.</p>
+          <ul class="skill-list">
+            <li>Figma & Adobe Suite</li>
+            <li>Motion Design</li>
+            <li>Brand Systems</li>
+            <li>Design Tokens</li>
+          </ul>
+        </div>
+        <div class="skill-card" id="skill-develop">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="40" height="40" rx="4" stroke="url(#chrome-grad-2)" stroke-width="2" />
+              <path d="M16 18L10 24L16 30" stroke="url(#chrome-grad-2)" stroke-width="2" stroke-linecap="round" />
+              <path d="M32 18L38 24L32 30" stroke="url(#chrome-grad-2)" stroke-width="2" stroke-linecap="round" />
+              <path d="M27 14L21 34" stroke="url(#chrome-grad-2)" stroke-width="2" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="chrome-grad-2" x1="0" y1="0" x2="48" y2="48">
+                  <stop offset="0%" stop-color="#c0c0c0" />
+                  <stop offset="50%" stop-color="#ffffff" />
+                  <stop offset="100%" stop-color="#808080" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3 class="skill-title">DEVELOP</h3>
+          <p class="skill-desc">Full-stack web development with modern frameworks, performant architectures, and clean
+            code.</p>
+          <ul class="skill-list">
+            <li>React / Next.js</li>
+            <li>TypeScript / Node</li>
+            <li>WebGL / Three.js</li>
+            <li>REST & GraphQL</li>
+          </ul>
+        </div>
+        <div class="skill-card" id="skill-create">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="url(#chrome-grad-3)" stroke-width="2" />
+              <circle cx="24" cy="24" r="12" stroke="url(#chrome-grad-3)" stroke-width="1.5" opacity="0.7" />
+              <circle cx="24" cy="24" r="4" fill="url(#chrome-grad-3)" opacity="0.5" />
+              <path d="M24 4V8" stroke="url(#chrome-grad-3)" stroke-width="2" stroke-linecap="round" />
+              <path d="M24 40V44" stroke="url(#chrome-grad-3)" stroke-width="2" stroke-linecap="round" />
+              <path d="M4 24H8" stroke="url(#chrome-grad-3)" stroke-width="2" stroke-linecap="round" />
+              <path d="M40 24H44" stroke="url(#chrome-grad-3)" stroke-width="2" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="chrome-grad-3" x1="0" y1="0" x2="48" y2="48">
+                  <stop offset="0%" stop-color="#c0c0c0" />
+                  <stop offset="50%" stop-color="#ffffff" />
+                  <stop offset="100%" stop-color="#808080" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <h3 class="skill-title">CREATE</h3>
+          <p class="skill-desc">Creative coding, generative art, interactive installations, and immersive digital
+            experiences.</p>
+          <ul class="skill-list">
+            <li>Creative Coding</li>
+            <li>Generative Art</li>
+            <li>Shaders / GLSL</li>
+            <li>Interactive Media</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-index">04</span>
+        <h2 class="section-title chrome-text">CONNECT</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-content">
+        <p class="contact-intro">
+          Have a project in mind? Let's build something <span class="highlight">extraordinary</span> together.
+        </p>
+        <a href="mailto:hello@cipher.dev" class="contact-email chrome-text" id="email-link">hello@cipher.dev</a>
+        <div class="contact-socials">
+          <a href="#" class="social-link" id="social-github">
+            <span class="social-name">GITHUB</span>
+            <span class="social-arrow">↗</span>
+          </a>
+          <a href="#" class="social-link" id="social-linkedin">
+            <span class="social-name">LINKEDIN</span>
+            <span class="social-arrow">↗</span>
+          </a>
+          <a href="#" class="social-link" id="social-dribbble">
+            <span class="social-name">DRIBBBLE</span>
+            <span class="social-arrow">↗</span>
+          </a>
+          <a href="#" class="social-link" id="social-twitter">
+            <span class="social-name">TWITTER</span>
+            <span class="social-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="footer-content">
+      <span class="footer-copy">© 2026 CIPHER TROVELA</span>
+      <span class="footer-built">BUILT WITH PRECISION</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
